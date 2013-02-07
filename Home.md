@@ -1,1 +1,1 @@
-Welcome to the js-yaml wiki!
+[Custom types](https://github.com/nodeca/js-yaml/wiki/Custom-types)
