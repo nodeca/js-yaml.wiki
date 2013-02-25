@@ -1,2 +1,3 @@
 - [Custom types](https://github.com/nodeca/js-yaml/wiki/Custom-types)
 - [Hidden options](https://github.com/nodeca/js-yaml/wiki/Hidden-options)
+- [Some silly benchmarks](https://github.com/nodeca/js-yaml/wiki/Other-languages-and-implementations)
