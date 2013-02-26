@@ -6,6 +6,9 @@ Note, that this benchmarks are NOT fine. But those are enougth for some interest
 4. Creating objects is not always cheap.
 5. Passing objects to language core from external bindings can trash speed of native parser.
 
+User data (7.2 mb, data.yml) https://gist.github.com/anonymous/5028302
+
+
 js-yaml:
 
 ```bash
