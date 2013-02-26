@@ -52,7 +52,7 @@ sys	0m0.024s
 php with libyaml:
 
 ```bash
-time php -r 'yaml_parse_file("/Users/olegchiruhin/Documents/data.yml");'
+time php -r 'yaml_parse_file("data.yml");'
 
 0,49s user 
 0,04s system 
@@ -63,8 +63,7 @@ time php -r 'yaml_parse_file("/Users/olegchiruhin/Documents/data.yml");'
 ruby 2.0 with libyaml:
 
 ```bash
-time ruby -r psych -e "Psych.load_file 'purge.yml'"
-ruby -r psych -e "Psych.load_file 'purge.yml'"
+time ruby -r psych -e "Psych.load_file 'data.yml'"
 
 6.34s user
 0.09s system
@@ -75,8 +74,7 @@ ruby -r psych -e "Psych.load_file 'purge.yml'"
 ruby 2.0 with syck (another parser with bindings):
 
 ```bash
-time ruby -r syck -e "Syck.load_file('purge.yml')"                          
-ruby -r syck -e "Syck.load_file('purge.yml')"
+time ruby -r syck -e "Syck.load_file('data.yml')"                          
 
 0.87s user
 0.02s system
