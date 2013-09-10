@@ -1,10 +1,10 @@
-Note, that this benchmarks are NOT fine. But those are enougth for some interesting conclusions:
+Note that these benchmarks are NOT fine. But those are enough for some interesting conclusions:
 
-1. v8 is really fast, if JS properly optimized
-2. C libraries doesn't means "much faster"
-3. Not all binary bindings are as cheap as you expect
-4. Creating objects is not always cheap.
-5. Passing objects to language core from external bindings can trash speed of native parser.
+1. v8 is really fast, if JS properly optimized;
+2. C libraries doesn't mean "much faster";
+3. not all binary bindings are as cheap as you would expect;
+4. creating objects is not always cheap;
+5. passing objects to language core from external bindings can trash speed of native parser.
 
 User data (7.2 mb, data.yml) https://gist.github.com/anonymous/5028302
 
