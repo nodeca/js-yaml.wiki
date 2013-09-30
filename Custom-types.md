@@ -13,8 +13,8 @@ list. Recursively.
 NOTE: Schemas must be immutable. So, it's better to use CONSTANT_LIKE_NAMES for
 them.
 
-There are predifined schemas in JS-YAML: `MINIMAL_SCHEMA`, `SAFE_SCHEMA`, and
-`DEFAULT_SCHEMA`.
+There are predifined schemas in JS-YAML: `DEFAULT_FULL_SCHEMA`,
+`DEFAULT_SAFE_SCHEMA`, `CORE_SCHEMA`, `JSON_SCHEMA`, and `FAILSAFE_SCHEMA`.
 
 
 ### new Type (tag, { loader, dumper })
