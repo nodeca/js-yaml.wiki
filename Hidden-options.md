@@ -1,4 +1,4 @@
-Loader has couple of additionsl options, needed only for debug/development:
+Loader has couple of additional options, needed only for debug/development:
 
 - `validate` _(default: true)_ - enables/disables input stream validation
   (unprintable symbols and other YAML requirements). If you are sure about
